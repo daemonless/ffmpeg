@@ -17,12 +17,6 @@ FFmpeg CLI (audio/video transcoding) on FreeBSD.
 | **Source** | [https://ffmpeg.org](https://ffmpeg.org) |
 | **Website** | [https://ffmpeg.org/](https://ffmpeg.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
-| `latest` / `pkg-latest` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
-
 ## Deployment
 
 ### Podman CLI
@@ -42,6 +36,12 @@ Save as `run.sh`, then run `sh run.sh`.
 | Path | Description |
 |------|-------------|
 | `/work` | Working directory for media in/out — bind-mount your files here |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
+| `latest` / `pkg-latest` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
