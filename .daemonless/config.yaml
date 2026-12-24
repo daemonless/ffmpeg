@@ -1,6 +1,9 @@
 # dbuild configuration — ffmpeg
 # Full reference: https://github.com/daemonless/dbuild
 build:
+  architectures:
+    - amd64
+    - aarch64
   variants:
     # pkg-based CLI: the single Containerfile installs ffmpeg from FreeBSD pkg.
     # pkg = quarterly (base-core:15-pkg), pkg-latest = rolling (15-pkg-latest).
