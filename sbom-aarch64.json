@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T15:36:59Z",
+  "generated": "2026-12-31T08:44:54Z",
   "image": "ffmpeg",
   "tags": {
     "pkg-aarch64": {
       "app_version": "9.0.2_2,1",
       "arch": "aarch64",
-      "generated": "2026-12-26T15:35:04Z",
+      "generated": "2026-12-31T08:42:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -309,8 +309,22 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dav1d",
             "version": "1.5.5_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -908,7 +922,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1070,7 +1084,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 145,
+        "freebsd": 147,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1078,13 +1092,13 @@
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 147
+        "total": 149
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "9.0.2_5,1",
+      "app_version": "9.1,1",
       "arch": "aarch64",
-      "generated": "2026-12-26T15:35:09Z",
+      "generated": "2026-12-31T08:42:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1386,10 +1400,31 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "curl",
+            "version": "8.24.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "dav1d",
             "version": "1.5.5_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1404,7 +1439,7 @@
               "GPLv3+"
             ],
             "name": "ffmpeg",
-            "version": "9.0.2_5,1"
+            "version": "9.1,1"
           },
           {
             "licenses": [
@@ -1550,7 +1585,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.2.1_1"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -1745,6 +1780,13 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "libnghttp2",
+            "version": "1.72.0"
+          },
+          {
+            "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "libogg",
@@ -1762,7 +1804,14 @@
               "LGPL21+"
             ],
             "name": "libplacebo",
-            "version": "7.387.0"
+            "version": "7.387.0_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libpsl",
+            "version": "0.23.3"
           },
           {
             "licenses": [
@@ -1770,6 +1819,13 @@
             ],
             "name": "librsvg2-rust",
             "version": "2.63.4_2"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "libssh2",
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -1991,14 +2047,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -2167,7 +2223,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 147,
+        "freebsd": 153,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2175,7 +2231,7 @@
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 149
+        "total": 155
       }
     }
   }
