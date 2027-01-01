@@ -23,7 +23,7 @@ LABEL org.opencontainers.image.title="ffmpeg" \
       org.opencontainers.image.licenses="GPL-3.0-or-later" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Media & Photos" \
       io.daemonless.pkg-name="${PKG_NAME}" \
       io.daemonless.arch="${FREEBSD_ARCH}"
 

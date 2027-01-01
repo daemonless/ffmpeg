@@ -4,7 +4,7 @@ x-daemonless:
   class: "cli"
   title: "FFmpeg"
   icon: ":simple-ffmpeg:"
-  category: "Utilities"
+  category: "Media & Photos"
   description: "FFmpeg CLI (audio/video transcoding) on FreeBSD."
   upstream_url: "https://ffmpeg.org"
   web_url: "https://ffmpeg.org/"
